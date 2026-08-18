@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --teal-deep: #064C4B;
+    --teal-primary: #0D7F7B;
+    --cream-warm: #F4EEDF;
+    --cream-paper: #FBF7ED;
+    --charcoal: #171918;
+    --sage-soft: #DFE9E4;
+
+    --background: var(--teal-deep);
+    --foreground: var(--cream-paper);
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  html, body {
+    margin: 0;
+    padding: 0;
+    background-color: var(--charcoal);
+    color: var(--cream-paper);
+    font-family: var(--font-sans), system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+@theme {
+  --color-teal-deep: var(--teal-deep);
+  --color-teal-primary: var(--teal-primary);
+  --color-cream-warm: var(--cream-warm);
+  --color-cream-paper: var(--cream-paper);
+  --color-charcoal: var(--charcoal);
+  --color-sage-soft: var(--sage-soft);
+}
+
+/* Custom Editorial Utilities */
+.tracking-tightest {
+  letter-spacing: -0.05em;
+}
+
+.text-stroke-cream {
+  -webkit-text-stroke: 1px rgba(244, 238, 223, 0.25);
+  color: transparent;
+}
+
