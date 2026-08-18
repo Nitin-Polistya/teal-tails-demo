@@ -1,0 +1,14 @@
+<svg width="800" height="1000" viewBox="0 0 800 1000" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="1000" rx="32" fill="#DFE9E4"/>
+  <rect x="30" y="30" width="740" height="940" rx="24" stroke="#064C4B" stroke-width="2"/>
+  <!-- Heart & Paw Harmony Graphic -->
+  <circle cx="400" cy="400" r="180" fill="#064C4B" fill-opacity="0.1"/>
+  <path d="M400 320 Q350 250 280 320 Q230 380 400 520 Q570 380 520 320 Q450 250 400 320 Z" fill="#064C4B"/>
+  <circle cx="340" cy="380" r="18" fill="#F4EEDF"/>
+  <circle cx="460" cy="380" r="18" fill="#F4EEDF"/>
+  <circle cx="300" cy="430" r="14" fill="#F4EEDF"/>
+  <circle cx="500" cy="430" r="14" fill="#F4EEDF"/>
+  <ellipse cx="400" cy="450" rx="28" ry="22" fill="#F4EEDF"/>
+  <text x="400" y="660" text-anchor="middle" fill="#064C4B" font-family="sans-serif" font-weight="900" font-size="36" letter-spacing="-1">ONE-ON-ONE CARE</text>
+  <text x="400" y="710" text-anchor="middle" fill="#0D7F7B" font-family="sans-serif" font-weight="600" font-size="20">Calmer Environment · Gentle Pace</text>
+</svg>

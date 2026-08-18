@@ -1,0 +1,11 @@
+<svg width="800" height="1000" viewBox="0 0 800 1000" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="1000" rx="32" fill="#FBF7ED"/>
+  <rect x="30" y="30" width="740" height="940" rx="24" stroke="#0D7F7B" stroke-width="2" stroke-dasharray="4 4"/>
+  <!-- Map / Studio Emblem -->
+  <circle cx="400" cy="380" r="160" fill="#0D7F7B" fill-opacity="0.15"/>
+  <path d="M400 240 C320 240 280 300 280 370 C280 470 400 580 400 580 C400 580 520 470 520 370 C520 300 480 240 400 240 Z" fill="#064C4B"/>
+  <circle cx="400" cy="360" r="40" fill="#F4EEDF"/>
+  <circle cx="400" cy="360" r="16" fill="#0D7F7B"/>
+  <text x="400" y="680" text-anchor="middle" fill="#064C4B" font-family="sans-serif" font-weight="900" font-size="34" letter-spacing="-1">4298 MAIN STREET</text>
+  <text x="400" y="730" text-anchor="middle" fill="#0D7F7B" font-family="sans-serif" font-weight="700" font-size="22" letter-spacing="2">PINSON, ALABAMA 35126</text>
+</svg>
