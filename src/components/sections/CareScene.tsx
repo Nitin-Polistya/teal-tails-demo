@@ -51,6 +51,7 @@ export function getCareScene() {
             src="/assets/teal-tails/editorial/care-portrait.png"
             alt="Gentle One-on-One Calming Pet Care Photography"
             fill
+            sizes="(max-width: 768px) 90vw, 384px"
             className="object-cover rounded-3xl drop-shadow-2xl"
           />
         </div>

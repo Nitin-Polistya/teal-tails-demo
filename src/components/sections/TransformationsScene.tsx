@@ -49,6 +49,7 @@ export function getTransformationsScene() {
             src="/assets/teal-tails/editorial/transformation-before-after.png"
             alt="Floof to Fresh Editorial Transformation Spread"
             fill
+            sizes="(max-width: 768px) 90vw, 512px"
             className="object-cover rounded-3xl drop-shadow-2xl"
           />
         </div>

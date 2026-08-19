@@ -54,13 +54,14 @@ export function getHeroScene(onBookClick: () => void) {
           </span>
         </div>
 
-        {/* Layer 2: Integrated Frameless Editorial Pet Photography (No Card Container) */}
+        {/* Layer 2: Integrated Frameless Editorial Pet Photography */}
         <div className="relative z-10 w-full max-w-md aspect-[4/5] flex items-center justify-center">
           <div className="relative w-full h-full transform transition-transform duration-700 hover:scale-[1.01]">
             <Image
               src="/assets/teal-tails/editorial/hero-dog.png"
               alt="Teal Tails Styling Editorial Pet Portrait"
               fill
+              sizes="(max-width: 768px) 90vw, 448px"
               className="object-contain drop-shadow-2xl rounded-3xl"
               priority
             />

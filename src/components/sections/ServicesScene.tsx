@@ -64,12 +64,13 @@ export function getServicesScene() {
     ),
     rightContent: (
       <div className="relative w-full h-full flex flex-col items-center justify-center">
-        {/* High-Resolution Editorial Grooming Photography (No Box Container) */}
+        {/* High-Resolution Editorial Grooming Photography */}
         <div className="relative z-10 w-full max-w-sm aspect-[4/5] flex items-center justify-center">
           <Image
             src="/assets/teal-tails/editorial/grooming-trim.png"
             alt="Editorial Pet Grooming Process Photography"
             fill
+            sizes="(max-width: 768px) 90vw, 384px"
             className="object-cover rounded-3xl drop-shadow-2xl"
           />
         </div>
