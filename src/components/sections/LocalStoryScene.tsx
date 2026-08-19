@@ -1,9 +1,13 @@
 "use client";
 
 import React from "react";
-import Image from "next/image";
 
 export function getLocalStoryScene() {
+  const directionsUrl =
+    "https://www.google.com/maps/search/?api=1&query=4298+Main+Street,+Pinson,+AL+35126";
+  const embedUrl =
+    "https://maps.google.com/maps?q=4298+Main+Street,+Pinson,+AL+35126&t=&z=15&ie=UTF8&iwloc=&output=embed";
+
   return {
     id: "story",
     bgColor: "#FBF7ED", // Paper Cream
@@ -56,16 +60,35 @@ export function getLocalStoryScene() {
       </div>
     ),
     rightContent: (
-      <div className="relative w-full h-full flex flex-col items-center justify-center">
-        {/* Supporting Background Location Linework Graphic (Demoted, Subtle, Lower Contrast) */}
-        <div className="relative z-10 w-full max-w-[220px] aspect-square flex items-center justify-center opacity-30 hover:opacity-60 transition-opacity">
-          <Image
-            src="/assets/teal-tails/local-pinson.svg"
-            alt="Pinson Main Street Location Graphic"
-            fill
-            sizes="(max-width: 768px) 50vw, 220px"
-            className="object-contain"
+      <div className="relative w-full h-full flex flex-col items-center justify-center py-4">
+        {/* Real Interactive Map Canvas Container */}
+        <div className="relative z-10 w-full max-w-md lg:max-w-lg h-[300px] sm:h-[400px] lg:h-[460px] rounded-3xl overflow-hidden border border-teal-primary/20 shadow-2xl bg-cream-warm/40 flex flex-col">
+          {/* Map Frame */}
+          <iframe
+            title="Teal Tails Styling LLC Studio Location - 4298 Main Street, Pinson, AL"
+            src={embedUrl}
+            className="w-full flex-1 border-0 pointer-events-auto"
+            loading="lazy"
+            allowFullScreen
           />
+
+          {/* Map Footer Bar with Directions Link */}
+          <div className="px-5 py-3.5 bg-teal-deep text-cream-paper flex items-center justify-between gap-4 text-xs font-mono border-t border-cream-warm/15">
+            <div className="flex items-center gap-2 truncate">
+              <span className="w-2 h-2 rounded-full bg-teal-primary shrink-0 animate-pulse" />
+              <span className="truncate text-cream-warm/90 font-bold">
+                4298 Main Street · Pinson, AL
+              </span>
+            </div>
+            <a
+              href={directionsUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="px-3.5 py-1.5 rounded-full bg-cream-warm text-teal-deep font-bold hover:bg-cream-paper transition-all text-[11px] uppercase tracking-wider shrink-0 flex items-center gap-1 shadow-md hover:scale-105"
+            >
+              Get Directions →
+            </a>
+          </div>
         </div>
       </div>
     ),
