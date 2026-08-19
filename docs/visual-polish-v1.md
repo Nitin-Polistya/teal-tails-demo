@@ -5,38 +5,36 @@ Transition the Teal Tails Styling LLC demo website from a working prototype to a
 
 ---
 
-## 2. Identified Visual Deficiencies & Solutions
+## 2. Honest Inventory of Visual Placeholders
 
-### A. Hero & Header (Phase A)
-- **Deficiency**: Right-side hero visual currently uses a dashed rectangular container with an illustrative vector dog silhouette, feeling like an embedded app card rather than a integrated editorial portrait.
-- **Solution**:
-  - Remove dashed rectangular panel framing.
-  - Create a large integrated pet cutout / photography composition with organic depth.
-  - Layer giant ghost `TAILS` typography behind and around the pet image with depth hierarchy (background lighting -> `TAILS` typography -> pet photograph -> metadata labels).
-  - Elevate hero background with subtle radial teal lighting and vignette without neon or SaaS gradients.
-  - Refine header with lighter visual weight and scene-aware transparency.
-
-### B. Grooming Experience & Transformations (Phase B)
-- **Deficiency**: Services section has a standard card-like stacked container list. Transformations section uses basic vector icons instead of a high-impact editorial before/after spread.
-- **Solution**:
-  - Convert services into an editorial spread featuring oversized numbering (`01`, `02`, `03`) with thin rules and rich typography instead of boxed card containers.
-  - Upgrade Transformations to a dramatic side-by-side editorial composition ("FROM FLOOF → FRESH").
-
-### C. One-on-One Care & Pinson Local Story (Phase C)
-- **Deficiency**: Care section feels crowded with badge pills. Local Story uses an oversized location-pin card. Headlines occasionally show visual overlap during transitions.
-- **Solution**:
-  - Simplify Care section with generous whitespace, a high-quality organic pet portrait, and clean typographic checklist.
-  - Editorialized Pinson Studio section with bold address typography and subtle map linework instead of an icon card.
-  - Eliminate headline visual echoes by controlling child opacity/layers.
-
-### D. Booking Finale & Global Polish (Phase D)
-- **Deficiency**: Booking section right-side contact card is somewhat plain.
-- **Solution**:
-  - Asymmetric closing assembly with bold typography, refined whitespace, clear appointment intake CTAs, and removal of debug UI indicators.
+> [!IMPORTANT]
+> The following visual assets in `public/assets/teal-tails/` remain **TEMPORARY ART-DIRECTION PLACEHOLDERS**:
+> - `hero-dog.svg` — Stylized vector dog illustration placeholder.
+> - `grooming-trim.svg` — Iconographic grooming shears graphic placeholder.
+> - `transformation-before-after.svg` — Paired floof-to-fresh diagram placeholder.
+> - `care-portrait.svg` — Paw/heart care symbol placeholder.
+> - `local-pinson.svg` — Location map marker emblem placeholder.
+>
+> These placeholders demonstrate art-direction layout and spatial composition, but are NOT final production-quality photography. They will be replaced with real high-resolution Teal Tails customer photography upon final client asset delivery.
 
 ---
 
-## 3. Strict Safety Constraints
+## 3. Defect Resolutions Log
+
+### A. Issue 1 — Broken Image in Transformations Scene
+- **Root Cause**: `public/assets/teal-tails/transformation-before-after.svg` contained a reference to a non-existent `#leftClip` path ID and raw unescaped XML ampersands (`&`), causing browser XML parse failures.
+- **Fix**: Escaped XML entities (`&amp;`) and removed invalid clip-path references. Verified asset loads with HTTP 200 and zero browser parse errors.
+
+### B. Issue 2 — Care → Pinson Content Collision
+- **Root Cause**: Both scenes shared identical vertical flex centering, headline font size, line wrapping, and body paragraph pixel coordinates on consecutive light backgrounds.
+- **Fix**: Refined sub-element typography, headline wrapping (`max-w-sm` top-aligned 3-line wrap in Care vs `max-w-xl` bottom-aligned 2-line wrap in Pinson Story), asymmetric padding, and distinct image aspect ratios.
+
+### C. Issue 5 — Booking Contact Panel
+- **Status**: The right contact panel in the Booking scene functions reliably and cleanly. Recorded as a future visual consideration for production polish.
+
+---
+
+## 4. Strict Safety Constraints
 - **Motion Engine (`SplitSceneStage.tsx`)**: 100% READ-ONLY.
 - **Brand Palette**: Deep Teal (`#064C4B`), Primary Teal (`#0D7F7B`), Warm Cream (`#F4EEDF`), Paper Cream (`#FBF7ED`), Charcoal (`#171918`), Soft Sage (`#DFE9E4`).
 - **Dependencies**: Zero new packages or animation libraries.

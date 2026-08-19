@@ -8,18 +8,18 @@ export function getTransformationsScene() {
     id: "transformations",
     bgColor: "#171918", // Charcoal
     leftContent: (
-      <div className="max-w-xl text-cream-paper flex flex-col justify-center">
+      <div className="max-w-lg text-cream-paper flex flex-col justify-center py-6">
         {/* Eyebrow Label */}
-        <div className="text-xs font-mono text-teal-primary tracking-widest uppercase mb-4 font-bold">
+        <div className="text-xs font-mono text-teal-primary tracking-widest uppercase mb-3 font-bold">
           02 / TRANSFORMATIONS
         </div>
 
         {/* Section Headline */}
-        <h2 className="text-5xl sm:text-7xl lg:text-8xl font-black text-cream-paper tracking-tighter leading-none mb-6">
+        <h2 className="text-5xl sm:text-6xl lg:text-7xl font-black text-cream-paper tracking-tighter leading-none mb-6">
           FROM FLOOF → FRESH.
         </h2>
 
-        <p className="text-base sm:text-lg text-cream-warm/80 mb-8 leading-relaxed">
+        <p className="text-sm sm:text-base text-cream-warm/80 mb-8 leading-relaxed max-w-md">
           See the magical difference clean scissoring, deep conditioning, and expressive styling make. Every tail leaves picture-ready and feeling light.
         </p>
 
