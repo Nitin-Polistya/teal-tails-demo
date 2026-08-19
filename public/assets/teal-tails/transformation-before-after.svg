@@ -1,23 +1,36 @@
-<svg width="1000" height="700" viewBox="0 0 1000 700" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <rect width="1000" height="700" rx="28" fill="#171918"/>
-  <!-- Left Side: Floof (Before) -->
-  <path d="M0 0 H500 V700 H0 Z" fill="#242826"/>
-  <circle cx="250" cy="300" r="140" fill="#DFE9E4" fill-opacity="0.2"/>
-  <!-- Fluffy Cloud Shape -->
-  <path d="M160 300 Q150 220 230 220 Q280 180 340 220 Q390 250 360 330 Q380 400 300 400 Q220 420 180 370 Z" fill="#DFE9E4" fill-opacity="0.6"/>
-  <text x="250" y="520" text-anchor="middle" fill="#DFE9E4" font-family="sans-serif" font-weight="800" font-size="28" letter-spacing="4">FLOOF (BEFORE)</text>
+<svg width="1000" height="650" viewBox="0 0 1000 650" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter id="shadowBeforeAfter" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="24" stdDeviation="30" flood-color="#000000" flood-opacity="0.6"/>
+    </filter>
+  </defs>
 
-  <!-- Split Seam -->
-  <line x1="500" y1="40" x2="500" y2="660" stroke="#0D7F7B" stroke-width="4" stroke-dasharray="12 12"/>
-  <circle cx="500" cy="350" r="28" fill="#0D7F7B"/>
-  <path d="M490 350 L496 344 M490 350 L496 356 M510 350 L504 344 M510 350 L504 356" stroke="#F4EEDF" stroke-width="3" stroke-linecap="round"/>
+  <!-- Container Base with Soft Rounded Edges -->
+  <g filter="url(#shadowBeforeAfter)">
+    <rect width="1000" height="650" rx="32" fill="#171918" stroke="#0D7F7B" stroke-width="2" stroke-opacity="0.3"/>
 
-  <!-- Right Side: Fresh (After) -->
-  <circle cx="750" cy="300" r="140" fill="#0D7F7B" fill-opacity="0.2"/>
-  <!-- Crisp Sculpted Shape -->
-  <rect x="650" y="200" width="200" height="200" rx="40" fill="#0D7F7B"/>
-  <circle cx="710" cy="260" r="14" fill="#F4EEDF"/>
-  <circle cx="790" cy="260" r="14" fill="#F4EEDF"/>
-  <path d="M720 330 Q750 360 780 330" stroke="#F4EEDF" stroke-width="6" stroke-linecap="round"/>
-  <text x="750" y="520" text-anchor="middle" fill="#F4EEDF" font-family="sans-serif" font-weight="800" font-size="28" letter-spacing="4">FRESH (AFTER)</text>
+    <!-- Left Side: Floof (Before) -->
+    <path d="M 0,0 L 498,0 L 498,650 L 0,650 Z" fill="#242826" clip-path="url(#leftClip)"/>
+    <circle cx="250" cy="300" r="170" fill="#DFE9E4" fill-opacity="0.08"/>
+    <!-- Abstract Overgrown Fluffy Cloud Silhouette -->
+    <path d="M 140,310 Q 120,200 230,190 Q 300,140 370,200 Q 420,240 390,340 Q 410,430 310,440 Q 210,460 160,390 Z" fill="#DFE9E4" fill-opacity="0.4"/>
+    <text x="250" y="540" text-anchor="middle" fill="#DFE9E4" font-family="sans-serif" font-weight="800" font-size="24" letter-spacing="4">01 / SHAGGY FLOOF</text>
+    <text x="250" y="575" text-anchor="middle" fill="#DFE9E4" fill-opacity="0.6" font-family="sans-serif" font-weight="500" font-size="14">Heavy mats, covered eyes & untrimmed coat</text>
+
+    <!-- Center Divide Seam -->
+    <line x1="500" y1="30" x2="500" y2="620" stroke="#0D7F7B" stroke-width="3" stroke-dasharray="10 10"/>
+    <circle cx="500" cy="325" r="28" fill="#0D7F7B"/>
+    <path d="M 488,325 L 494,319 M 488,325 L 494,331 M 512,325 L 506,319 M 512,325 L 506,331" stroke="#F4EEDF" stroke-width="3" stroke-linecap="round"/>
+
+    <!-- Right Side: Fresh (After) -->
+    <circle cx="750" cy="300" r="170" fill="#0D7F7B" fill-opacity="0.15"/>
+    <!-- Sculpted Crisp Grooming Silhouette -->
+    <rect x="640" y="190" width="220" height="220" rx="60" fill="#0D7F7B"/>
+    <circle cx="705" cy="260" r="16" fill="#F4EEDF"/>
+    <circle cx="795" cy="260" r="16" fill="#F4EEDF"/>
+    <ellipse cx="750" cy="305" rx="26" ry="18" fill="#171918"/>
+    <path d="M 715,350 Q 750,375 785,350" stroke="#F4EEDF" stroke-width="6" stroke-linecap="round"/>
+    <text x="750" y="540" text-anchor="middle" fill="#F4EEDF" font-family="sans-serif" font-weight="800" font-size="24" letter-spacing="4">02 / FRESH STYLED</text>
+    <text x="750" y="575" text-anchor="middle" fill="#0D7F7B" font-family="sans-serif" font-weight="600" font-size="14">Hand-scissored coat, clear eyes & vibrant finish</text>
+  </g>
 </svg>
