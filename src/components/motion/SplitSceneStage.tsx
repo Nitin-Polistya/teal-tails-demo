@@ -35,6 +35,10 @@ export default function SplitSceneStage({
   const rightRefs = useRef<(HTMLDivElement | null)[]>([]);
 
   useEffect(() => {
+    onActiveSceneChange?.(activeIndex);
+  }, [activeIndex, onActiveSceneChange]);
+
+  useEffect(() => {
     if (typeof window === "undefined" || !containerRef.current || scenes.length === 0) {
       return;
     }
@@ -65,13 +69,7 @@ export default function SplitSceneStage({
               numScenes - 1,
               Math.floor(rawProgress + 0.5)
             );
-            setActiveIndex((prev) => {
-              if (prev !== currentIdx) {
-                onActiveSceneChange?.(currentIdx);
-                return currentIdx;
-              }
-              return prev;
-            });
+            setActiveIndex((prev) => (prev !== currentIdx ? currentIdx : prev));
           },
         },
       });
