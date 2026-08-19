@@ -1,11 +1,29 @@
-<svg width="800" height="1000" viewBox="0 0 800 1000" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <rect width="800" height="1000" rx="32" fill="#FBF7ED"/>
-  <rect x="30" y="30" width="740" height="940" rx="24" stroke="#0D7F7B" stroke-width="2" stroke-dasharray="4 4"/>
-  <!-- Map / Studio Emblem -->
-  <circle cx="400" cy="380" r="160" fill="#0D7F7B" fill-opacity="0.15"/>
-  <path d="M400 240 C320 240 280 300 280 370 C280 470 400 580 400 580 C400 580 520 470 520 370 C520 300 480 240 400 240 Z" fill="#064C4B"/>
-  <circle cx="400" cy="360" r="40" fill="#F4EEDF"/>
-  <circle cx="400" cy="360" r="16" fill="#0D7F7B"/>
-  <text x="400" y="680" text-anchor="middle" fill="#064C4B" font-family="sans-serif" font-weight="900" font-size="34" letter-spacing="-1">4298 MAIN STREET</text>
-  <text x="400" y="730" text-anchor="middle" fill="#0D7F7B" font-family="sans-serif" font-weight="700" font-size="22" letter-spacing="2">PINSON, ALABAMA 35126</text>
+<svg width="800" height="950" viewBox="0 0 800 950" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="pinsonGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0D7F7B" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#FBF7ED" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadowPinson" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="20" stdDeviation="28" flood-color="#064C4B" flood-opacity="0.15"/>
+    </filter>
+  </defs>
+
+  <circle cx="400" cy="450" r="360" fill="url(#pinsonGlow)"/>
+
+  <!-- Integrated Location Linework (Borderless) -->
+  <g filter="url(#shadowPinson)">
+    <!-- Concentric Map Rings -->
+    <circle cx="400" cy="400" r="220" stroke="#0D7F7B" stroke-width="1.5" stroke-dasharray="6 6" opacity="0.4"/>
+    <circle cx="400" cy="400" r="160" stroke="#064C4B" stroke-width="1" opacity="0.2"/>
+
+    <!-- Map Marker Silhouette -->
+    <path d="M 400,240 C 320,240 280,300 280,370 C 280,470 400,580 400,580 C 400,580 520,470 520,370 C 520,300 480,240 400,240 Z" fill="#064C4B"/>
+    <circle cx="400" cy="360" r="42" fill="#F4EEDF"/>
+    <circle cx="400" cy="360" r="18" fill="#0D7F7B"/>
+
+    <!-- Address Badge -->
+    <rect x="230" y="680" width="340" height="52" rx="26" fill="#064C4B"/>
+    <text x="400" y="712" text-anchor="middle" fill="#F4EEDF" font-family="sans-serif" font-weight="800" font-size="13" letter-spacing="3">4298 MAIN ST · PINSON AL</text>
+  </g>
 </svg>
