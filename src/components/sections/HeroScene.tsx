@@ -45,7 +45,7 @@ export function getHeroScene(onBookClick: () => void) {
     rightContent: (
       <div className="relative w-full h-full flex flex-col items-center justify-center">
         {/* Ambient Radial Depth Glow */}
-        <div className="absolute w-[520px] h-[520px] rounded-full bg-teal-primary/20 blur-3xl pointer-events-none" />
+        <div className="absolute w-[560px] h-[560px] rounded-full bg-teal-primary/25 blur-3xl pointer-events-none" />
 
         {/* Layer 1: Giant Integrated TAILS Background Typography */}
         <div className="absolute inset-0 flex items-center justify-center pointer-events-none select-none z-0">
@@ -54,15 +54,15 @@ export function getHeroScene(onBookClick: () => void) {
           </span>
         </div>
 
-        {/* Layer 2: Integrated Frameless Editorial Pet Photography */}
-        <div className="relative z-10 w-full max-w-md aspect-[4/5] flex items-center justify-center">
+        {/* Layer 2: Seamless Integrated Editorial Pet Photography */}
+        <div className="relative z-10 w-full max-w-md aspect-square sm:aspect-[4/5] flex items-center justify-center">
           <div className="relative w-full h-full transform transition-transform duration-700 hover:scale-[1.01]">
             <Image
               src="/assets/teal-tails/editorial/hero-dog.png"
-              alt="Teal Tails Styling Editorial Pet Portrait"
+              alt="Teal Tails Styling Seamless Editorial Pet Portrait"
               fill
               sizes="(max-width: 768px) 90vw, 448px"
-              className="object-contain drop-shadow-2xl rounded-3xl"
+              className="object-cover rounded-3xl drop-shadow-2xl mix-blend-normal"
               priority
             />
           </div>
