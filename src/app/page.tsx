@@ -52,11 +52,6 @@ export default function Home() {
 
       {/* Minimal Footer */}
       <SiteFooter />
-
-      {/* Active Scene Indicator Pill */}
-      <div className="fixed bottom-6 right-6 z-50 px-4 py-2 rounded-full bg-charcoal/80 backdrop-blur-md border border-cream-warm/20 text-[11px] font-mono text-cream-warm shadow-lg hidden sm:block">
-        <span className="text-teal-primary font-bold">SCENE {activeIndex + 1}/{scenes.length}</span> · {scenes[activeIndex]?.id.toUpperCase()}
-      </div>
     </main>
   );
 }
