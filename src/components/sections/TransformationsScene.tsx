@@ -23,21 +23,21 @@ export function getTransformationsScene() {
           See the magical difference clean scissoring, deep conditioning, and expressive styling make. Every tail leaves picture-ready and feeling light.
         </p>
 
-        {/* Editorial Text Dividers */}
+        {/* Editorial Neutral Labels */}
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 border-t border-cream-warm/15 pt-6">
           <div className="border-l-2 border-teal-deep pl-4">
             <span className="text-xs font-mono text-cream-warm/60 uppercase font-bold block mb-1">
-              01 / BEFORE GROOM
+              01 / PRE-GROOM
             </span>
-            <p className="text-base font-bold text-cream-paper">Overgrown & Shaggy</p>
-            <p className="text-xs text-cream-warm/70 mt-1 leading-normal">Heavy mats, covered eyes, and dense seasonal coat build-up.</p>
+            <p className="text-base font-bold text-cream-paper">Natural Coat</p>
+            <p className="text-xs text-cream-warm/70 mt-1 leading-normal">Natural coat growth before personalized styling.</p>
           </div>
           <div className="border-l-2 border-teal-primary pl-4">
             <span className="text-xs font-mono text-teal-primary uppercase font-bold block mb-1">
               02 / AFTER STYLING
             </span>
-            <p className="text-base font-bold text-cream-paper">Sculpted & Vibrant</p>
-            <p className="text-xs text-cream-warm/80 mt-1 leading-normal">Light coat, clear expressive eyes, and styled photo-ready finish.</p>
+            <p className="text-base font-bold text-cream-paper">Polished Finish</p>
+            <p className="text-xs text-cream-warm/80 mt-1 leading-normal">Sculpted shape, light coat, and fresh finish.</p>
           </div>
         </div>
       </div>
@@ -46,10 +46,10 @@ export function getTransformationsScene() {
       <div className="relative w-full h-full flex flex-col items-center justify-center">
         <div className="relative z-10 w-full max-w-lg aspect-[16/10] flex items-center justify-center">
           <Image
-            src="/assets/teal-tails/transformation-before-after.svg"
-            alt="Floof to Fresh Transformation Spread"
+            src="/assets/teal-tails/editorial/transformation-before-after.png"
+            alt="Floof to Fresh Editorial Transformation Spread"
             fill
-            className="object-contain drop-shadow-2xl"
+            className="object-cover rounded-3xl drop-shadow-2xl"
           />
         </div>
       </div>

@@ -20,7 +20,7 @@ export function getServicesScene() {
         </h2>
 
         <p className="text-sm sm:text-base text-charcoal/80 mb-6 leading-relaxed max-w-md">
-          No loud assembly lines or rushed cages. Every pet enjoys dedicated, gentle grooming sessions styled carefully to fit their unique fluff, breed, and lifestyle.
+          No loud assembly lines or rushed cages. Every pet enjoys dedicated, gentle grooming sessions styled carefully to fit their fluff and personality.
         </p>
 
         {/* Editorial Service Spread — Thin Rules */}
@@ -28,18 +28,18 @@ export function getServicesScene() {
           {[
             {
               num: "01",
-              title: "STYLISH TRIMS & SCISSORING",
-              desc: "Hand-scissored breed cuts, puppy trims, and fluff shaping.",
+              title: "STYLISH TRIMS",
+              desc: "Tailored trims and precision scissor work for every breed.",
             },
             {
               num: "02",
-              title: "CREATIVE COLOR ACCENTS",
-              desc: "Pet-safe coat highlights, ears/tail tinting, and seasonal pops.",
+              title: "CREATIVE COLOR",
+              desc: "Expressive pet coat color accents for extra flair.",
             },
             {
               num: "03",
-              title: "GENTLE BATHS & PAW CARE",
-              desc: "Soothing bath rituals, nail filing, and stress-free drying.",
+              title: "GENTLE GROOMING",
+              desc: "Soothing bath rituals, nail care, and one-on-one attention.",
             },
           ].map((item) => (
             <div
@@ -64,13 +64,13 @@ export function getServicesScene() {
     ),
     rightContent: (
       <div className="relative w-full h-full flex flex-col items-center justify-center">
-        {/* Integrated Editorial Visual — Borderless Square Layer */}
-        <div className="relative z-10 w-full max-w-sm aspect-square flex items-center justify-center">
+        {/* High-Resolution Editorial Grooming Photography (No Box Container) */}
+        <div className="relative z-10 w-full max-w-sm aspect-[4/5] flex items-center justify-center">
           <Image
-            src="/assets/teal-tails/grooming-trim.svg"
-            alt="Editorial Grooming Trims"
+            src="/assets/teal-tails/editorial/grooming-trim.png"
+            alt="Editorial Pet Grooming Process Photography"
             fill
-            className="object-contain drop-shadow-xl"
+            className="object-cover rounded-3xl drop-shadow-2xl"
           />
         </div>
       </div>
