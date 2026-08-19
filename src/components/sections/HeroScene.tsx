@@ -54,15 +54,15 @@ export function getHeroScene(onBookClick: () => void) {
           </span>
         </div>
 
-        {/* Layer 2: Seamless Integrated Editorial Pet Photography */}
+        {/* Layer 2: Seamless Integrated Editorial Pet Photography (Versioned Asset hero-dog-v2.png) */}
         <div className="relative z-10 w-full max-w-md aspect-square sm:aspect-[4/5] flex items-center justify-center">
           <div className="relative w-full h-full transform transition-transform duration-700 hover:scale-[1.01]">
             <Image
-              src="/assets/teal-tails/editorial/hero-dog.png"
+              src="/assets/teal-tails/editorial/hero-dog-v2.png"
               alt="Teal Tails Styling Seamless Editorial Pet Portrait"
               fill
               sizes="(max-width: 768px) 90vw, 448px"
-              className="object-cover rounded-3xl drop-shadow-2xl mix-blend-normal"
+              className="object-cover rounded-3xl drop-shadow-2xl"
               priority
             />
           </div>

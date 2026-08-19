@@ -49,12 +49,13 @@ export function getTransformationsScene() {
     ),
     rightContent: (
       <div className="relative w-full h-full flex flex-col items-center justify-center">
-        <div className="relative z-10 w-full max-w-md aspect-[16/10] flex items-center justify-center">
+        {/* High-Resolution Editorial Clean Goldendoodle Transformation Spread (Versioned Asset transformation-before-after-v2.png) */}
+        <div className="relative z-10 w-full max-w-md lg:max-w-lg aspect-square sm:aspect-[16/10] flex items-center justify-center">
           <Image
-            src="/assets/teal-tails/editorial/transformation-before-after.png"
+            src="/assets/teal-tails/editorial/transformation-before-after-v2.png"
             alt="Floof to Fresh Editorial Transformation Spread"
             fill
-            sizes="(max-width: 768px) 90vw, 448px"
+            sizes="(max-width: 768px) 90vw, 512px"
             className="object-cover rounded-3xl drop-shadow-2xl"
           />
         </div>
