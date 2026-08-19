@@ -18,7 +18,7 @@ export function getBookingScene() {
           READY FOR A FRESH LOOK?
         </h2>
 
-        <p className="text-base sm:text-lg text-cream-warm/80 mb-8 leading-relaxed">
+        <p className="text-base sm:text-lg text-cream-warm/80 mb-8 leading-relaxed max-w-md">
           Give your pet the gentle 1-on-1 grooming attention they deserve. Book your appointment intake online or call our Pinson studio directly.
         </p>
 
@@ -43,41 +43,38 @@ export function getBookingScene() {
     ),
     rightContent: (
       <div className="relative w-full h-full flex flex-col items-center justify-center">
-        {/* Asymmetric Closing Contact Card */}
-        <div className="w-full max-w-md p-8 rounded-3xl bg-teal-deep/90 border border-cream-warm/25 shadow-2xl text-cream-paper space-y-6">
+        {/* Asymmetric Borderless Editorial Contact Layout */}
+        <div className="w-full max-w-md p-6 text-cream-paper space-y-6 border-l border-cream-warm/20 pl-8">
           <div>
             <span className="text-[10px] font-mono text-teal-primary tracking-widest uppercase font-bold block mb-1">
               STUDIO CONTACT
             </span>
-            <h3 className="text-2xl font-black text-cream-paper tracking-tight uppercase">
+            <h3 className="text-3xl font-black text-cream-paper tracking-tight uppercase">
               TEAL TAILS STYLING LLC
             </h3>
           </div>
 
           <div className="space-y-4 text-xs sm:text-sm text-cream-warm/90 border-t border-cream-warm/15 pt-4">
-            <div className="flex items-start gap-3">
-              <span className="text-teal-primary font-bold">📍</span>
-              <div>
-                <p className="font-bold text-cream-paper">Studio Address</p>
-                <p className="text-xs text-cream-warm/80">4298 Main Street, Pinson, AL 35126</p>
-              </div>
+            <div>
+              <p className="font-bold text-cream-paper uppercase text-xs tracking-wider text-teal-primary">
+                STUDIO ADDRESS
+              </p>
+              <p className="text-sm text-cream-warm/90 mt-0.5">4298 Main Street, Pinson, AL 35126</p>
             </div>
 
-            <div className="flex items-start gap-3">
-              <span className="text-teal-primary font-bold">📞</span>
-              <div>
-                <p className="font-bold text-cream-paper">Direct Phone</p>
-                <p className="text-xs text-cream-warm/80">(205) 687-5899</p>
-              </div>
+            <div>
+              <p className="font-bold text-cream-paper uppercase text-xs tracking-wider text-teal-primary">
+                DIRECT PHONE
+              </p>
+              <p className="text-sm text-cream-warm/90 mt-0.5">(205) 687-5899</p>
             </div>
 
-            <div className="flex items-start gap-3">
-              <span className="text-teal-primary font-bold">🌐</span>
-              <div>
-                <p className="font-bold text-cream-paper">Social Media</p>
-                <p className="text-xs text-cream-warm/80">Facebook: facebook.com/tealtailsstylingLLC</p>
-                <p className="text-xs text-cream-warm/80">Instagram: @tealtails_styling</p>
-              </div>
+            <div>
+              <p className="font-bold text-cream-paper uppercase text-xs tracking-wider text-teal-primary">
+                SOCIAL MEDIA
+              </p>
+              <p className="text-xs text-cream-warm/80 mt-0.5">Facebook: facebook.com/tealtailsstylingLLC</p>
+              <p className="text-xs text-cream-warm/80">Instagram: @tealtails_styling</p>
             </div>
           </div>
 
