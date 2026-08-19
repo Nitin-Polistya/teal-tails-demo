@@ -14,7 +14,7 @@ export function getCareScene() {
           03 / ONE-ON-ONE CARE
         </div>
 
-        {/* Section Headline — Distinct upper position & 3-line wrap */}
+        {/* Section Headline */}
         <h2 className="text-4xl sm:text-5xl lg:text-6xl font-black text-teal-deep tracking-tighter leading-tight mb-5 max-w-sm">
           GOOD GROOMING SHOULD FEEL GOOD TOO.
         </h2>
@@ -27,9 +27,9 @@ export function getCareScene() {
         <div className="space-y-3 border-t border-teal-deep/15 pt-4">
           {[
             "Individualized 1-on-1 grooming attention",
-            "Calmer, noise-reduced studio atmosphere",
-            "Patience-first rest breaks for anxious dogs",
-            "Positive trust-building coaxing",
+            "Calmer, personalized studio environment",
+            "Patience-first rest breaks when needed",
+            "Trust-building approach & gentle handling",
           ].map((text, idx) => (
             <div key={idx} className="flex items-center gap-3">
               <span className="w-5 h-5 rounded-full bg-teal-deep text-cream-paper flex items-center justify-center text-[10px] font-bold shrink-0">
@@ -45,12 +45,13 @@ export function getCareScene() {
     ),
     rightContent: (
       <div className="relative w-full h-full flex flex-col items-center justify-center">
-        <div className="relative z-10 w-full max-w-xs sm:max-w-sm aspect-square flex items-center justify-center">
+        {/* High-Resolution Emotional Editorial Care Photography */}
+        <div className="relative z-10 w-full max-w-xs sm:max-w-sm aspect-[4/5] flex items-center justify-center">
           <Image
-            src="/assets/teal-tails/care-portrait.svg"
-            alt="One on One Calming Grooming Care"
+            src="/assets/teal-tails/editorial/care-portrait.png"
+            alt="Gentle One-on-One Calming Pet Care Photography"
             fill
-            className="object-contain drop-shadow-lg"
+            className="object-cover rounded-3xl drop-shadow-2xl"
           />
         </div>
       </div>
