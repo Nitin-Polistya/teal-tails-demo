@@ -1,12 +1,15 @@
 "use client";
 
-import React, { useEffect, useRef, useState } from "react";
+import React, { useEffect, useLayoutEffect, useRef, useState } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 
 if (typeof window !== "undefined") {
   gsap.registerPlugin(ScrollTrigger);
 }
+
+const useIsomorphicLayoutEffect =
+  typeof window !== "undefined" ? useLayoutEffect : useEffect;
 
 export interface SceneData {
   id: string;
@@ -27,6 +30,7 @@ export default function SplitSceneStage({
 }: SplitSceneStageProps) {
   const containerRef = useRef<HTMLDivElement>(null);
   const stickyRef = useRef<HTMLDivElement>(null);
+  const stageContentRef = useRef<HTMLDivElement>(null);
   const [activeIndex, setActiveIndex] = useState(0);
 
   // References for scene elements
@@ -38,7 +42,7 @@ export default function SplitSceneStage({
     onActiveSceneChange?.(activeIndex);
   }, [activeIndex, onActiveSceneChange]);
 
-  useEffect(() => {
+  useIsomorphicLayoutEffect(() => {
     if (typeof window === "undefined" || !containerRef.current || scenes.length === 0) {
       return;
     }
@@ -49,6 +53,11 @@ export default function SplitSceneStage({
     ).matches;
 
     const isMobile = window.innerWidth < 768;
+
+    // Pre-initialization: ensure stage content starts hidden before GSAP establishes positions
+    if (stageContentRef.current) {
+      gsap.set(stageContentRef.current, { opacity: 0 });
+    }
 
     const ctx = gsap.context(() => {
       const numScenes = scenes.length;
@@ -224,10 +233,22 @@ export default function SplitSceneStage({
 
         mainTl.add(stepTl, i);
       }
+
+      // Sync ScrollTrigger position to handle browser refresh while scrolled down
+      ScrollTrigger.refresh();
+
+      // Smoothly reveal initialized stage content once GSAP layout & ScrollTrigger are synced
+      if (stageContentRef.current) {
+        gsap.to(stageContentRef.current, {
+          opacity: 1,
+          duration: 0.1,
+          ease: "power1.out",
+        });
+      }
     }, containerRef);
 
     return () => ctx.revert();
-  }, [scenes, onActiveSceneChange]);
+  }, [scenes]);
 
   return (
     <div
@@ -249,7 +270,10 @@ export default function SplitSceneStage({
                 bgRefs.current[index] = el;
               }}
               className="absolute inset-0 w-full h-full transition-colors duration-700"
-              style={{ backgroundColor: scene.bgColor }}
+              style={{
+                backgroundColor: scene.bgColor,
+                opacity: index === 0 ? 1 : 0,
+              }}
             >
               {/* Optional subtle texture/gradient overlay */}
               <div className="absolute inset-0 bg-gradient-to-b from-black/10 via-transparent to-black/20" />
@@ -257,8 +281,12 @@ export default function SplitSceneStage({
           ))}
         </div>
 
-        {/* Layer B: Transparent Split Content System */}
-        <div className="absolute inset-0 z-10 w-full h-full">
+        {/* Layer B: Transparent Split Content System (Pre-init hidden via opacity: 0 inline style) */}
+        <div
+          ref={stageContentRef}
+          className="absolute inset-0 z-10 w-full h-full"
+          style={{ opacity: 0 }}
+        >
           {scenes.map((scene, index) => (
             <div
               key={`scene-${scene.id}`}
@@ -272,6 +300,9 @@ export default function SplitSceneStage({
                   leftRefs.current[index] = el;
                 }}
                 className="w-full h-full flex flex-col justify-center px-6 md:px-16 py-12 relative z-10"
+                style={{
+                  opacity: index === 0 ? 1 : 0,
+                }}
               >
                 {scene.leftContent}
               </div>
@@ -282,6 +313,9 @@ export default function SplitSceneStage({
                   rightRefs.current[index] = el;
                 }}
                 className="w-full h-full flex flex-col justify-center px-6 md:px-16 py-12 relative z-10"
+                style={{
+                  opacity: index === 0 ? 1 : 0,
+                }}
               >
                 {scene.rightContent}
               </div>
