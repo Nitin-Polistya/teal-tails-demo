@@ -1,13 +1,38 @@
-<svg width="800" height="1000" viewBox="0 0 800 1000" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <rect width="800" height="1000" rx="32" fill="#F4EEDF"/>
-  <rect x="30" y="30" width="740" height="940" rx="24" stroke="#064C4B" stroke-width="2" stroke-dasharray="6 6"/>
-  <!-- Shears / Grooming Graphic Concept -->
-  <circle cx="400" cy="400" r="160" fill="#0D7F7B" fill-opacity="0.1"/>
-  <!-- Stylized Grooming Scissors -->
-  <path d="M300 280 L480 460 M480 280 L300 460" stroke="#064C4B" stroke-width="12" stroke-linecap="round"/>
-  <circle cx="280" cy="260" r="30" stroke="#064C4B" stroke-width="10" fill="none"/>
-  <circle cx="520" cy="260" r="30" stroke="#064C4B" stroke-width="10" fill="none"/>
-  <circle cx="400" cy="370" r="14" fill="#0D7F7B"/>
-  <text x="400" y="600" text-anchor="middle" fill="#064C4B" font-family="sans-serif" font-weight="900" font-size="42" letter-spacing="-1">EDITORIAL TRIMS</text>
-  <text x="400" y="650" text-anchor="middle" fill="#0D7F7B" font-family="sans-serif" font-weight="600" font-size="20">Tailored Trims & Creative Color</text>
+<svg width="800" height="950" viewBox="0 0 800 950" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="serviceGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0D7F7B" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#F4EEDF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="softShadowServices" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="20" stdDeviation="28" flood-color="#064C4B" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+
+  <!-- Ambient Backdrop Glow -->
+  <circle cx="400" cy="450" r="360" fill="url(#serviceGlow)"/>
+
+  <!-- Integrated Editorial Graphic (No dashed box or framed UI card) -->
+  <g filter="url(#softShadowServices)">
+    <!-- Main Background Artwork Shield -->
+    <rect x="150" y="150" width="500" height="650" rx="200" fill="#FBF7ED" stroke="#0D7F7B" stroke-width="2" stroke-opacity="0.3"/>
+
+    <!-- Sculpted Geometric Styling Shapes -->
+    <circle cx="400" cy="420" r="180" fill="#DFE9E4"/>
+    <circle cx="400" cy="420" r="130" fill="#0D7F7B" fill-opacity="0.15"/>
+
+    <!-- Stylized Precision Grooming Shears -->
+    <path d="M 310,290 L 490,550 M 490,290 L 310,550" stroke="#064C4B" stroke-width="14" stroke-linecap="round"/>
+    <circle cx="285" cy="265" r="35" stroke="#064C4B" stroke-width="12" fill="#FBF7ED"/>
+    <circle cx="515" cy="265" r="35" stroke="#064C4B" stroke-width="12" fill="#FBF7ED"/>
+    <circle cx="400" cy="420" r="18" fill="#0D7F7B"/>
+    <circle cx="400" cy="420" r="8" fill="#FBF7ED"/>
+
+    <!-- Editorial Accent Rings -->
+    <circle cx="400" cy="420" r="220" stroke="#064C4B" stroke-width="1" stroke-dasharray="8 8" opacity="0.4"/>
+
+    <!-- Minimal Typography Badge -->
+    <rect x="250" y="700" width="300" height="50" rx="25" fill="#064C4B"/>
+    <text x="400" y="732" text-anchor="middle" fill="#F4EEDF" font-family="sans-serif" font-weight="800" font-size="13" letter-spacing="3">EDITORIAL SCISSORED TRIMS</text>
+  </g>
 </svg>

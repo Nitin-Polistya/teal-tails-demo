@@ -1,14 +1,33 @@
-<svg width="800" height="1000" viewBox="0 0 800 1000" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <rect width="800" height="1000" rx="32" fill="#DFE9E4"/>
-  <rect x="30" y="30" width="740" height="940" rx="24" stroke="#064C4B" stroke-width="2"/>
-  <!-- Heart & Paw Harmony Graphic -->
-  <circle cx="400" cy="400" r="180" fill="#064C4B" fill-opacity="0.1"/>
-  <path d="M400 320 Q350 250 280 320 Q230 380 400 520 Q570 380 520 320 Q450 250 400 320 Z" fill="#064C4B"/>
-  <circle cx="340" cy="380" r="18" fill="#F4EEDF"/>
-  <circle cx="460" cy="380" r="18" fill="#F4EEDF"/>
-  <circle cx="300" cy="430" r="14" fill="#F4EEDF"/>
-  <circle cx="500" cy="430" r="14" fill="#F4EEDF"/>
-  <ellipse cx="400" cy="450" rx="28" ry="22" fill="#F4EEDF"/>
-  <text x="400" y="660" text-anchor="middle" fill="#064C4B" font-family="sans-serif" font-weight="900" font-size="36" letter-spacing="-1">ONE-ON-ONE CARE</text>
-  <text x="400" y="710" text-anchor="middle" fill="#0D7F7B" font-family="sans-serif" font-weight="600" font-size="20">Calmer Environment · Gentle Pace</text>
+<svg width="800" height="950" viewBox="0 0 800 950" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="careGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#064C4B" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#DFE9E4" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="softCareShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="20" stdDeviation="28" flood-color="#064C4B" flood-opacity="0.2"/>
+    </filter>
+  </defs>
+
+  <!-- Ambient Backdrop -->
+  <circle cx="400" cy="450" r="360" fill="url(#careGlow)"/>
+
+  <!-- Borderless Integrated Care Graphic -->
+  <g filter="url(#softCareShadow)">
+    <circle cx="400" cy="420" r="220" fill="#064C4B" fill-opacity="0.08"/>
+
+    <!-- Calming Heart & Paw Harmony Emblem -->
+    <path d="M 400,320 Q 350,250 280,320 Q 230,380 400,520 Q 570,380 520,320 Q 450,250 400,320 Z" fill="#064C4B"/>
+
+    <!-- Gentle Paw Details in Warm Cream -->
+    <circle cx="340" cy="380" r="18" fill="#F4EEDF"/>
+    <circle cx="460" cy="380" r="18" fill="#F4EEDF"/>
+    <circle cx="300" cy="430" r="14" fill="#F4EEDF"/>
+    <circle cx="500" cy="430" r="14" fill="#F4EEDF"/>
+    <ellipse cx="400" cy="450" rx="28" ry="22" fill="#F4EEDF"/>
+
+    <!-- Editorial Caption Badge -->
+    <rect x="250" y="680" width="300" height="50" rx="25" fill="#064C4B"/>
+    <text x="400" y="712" text-anchor="middle" fill="#F4EEDF" font-family="sans-serif" font-weight="800" font-size="13" letter-spacing="3">1-ON-1 PACED Grooming</text>
+  </g>
 </svg>
