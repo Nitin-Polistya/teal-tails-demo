@@ -20,7 +20,7 @@ export function getCareScene() {
         </h2>
 
         <p className="text-xs sm:text-sm text-charcoal/80 mb-6 leading-relaxed">
-          We prioritize comfort and trust above all. Sensitive dogs receive extra patience, gentle rest breaks, and quiet handling so grooming becomes a happy routine.
+          Comfort and trust are part of the experience, with individualized attention and breaks when needed.
         </p>
 
         {/* Typographic Care Principles */}

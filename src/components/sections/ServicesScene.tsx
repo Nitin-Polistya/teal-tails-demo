@@ -20,7 +20,7 @@ export function getServicesScene() {
         </h2>
 
         <p className="text-sm sm:text-base text-charcoal/80 mb-6 leading-relaxed max-w-md">
-          No loud assembly lines or rushed cages. Every pet enjoys dedicated, gentle grooming sessions styled carefully to fit their fluff and personality.
+          Personalized grooming with thoughtful attention to each pet’s comfort, style, and personality.
         </p>
 
         {/* Editorial Service Spread — Thin Rules */}
@@ -29,7 +29,7 @@ export function getServicesScene() {
             {
               num: "01",
               title: "STYLISH TRIMS",
-              desc: "Tailored trims and precision scissor work for every breed.",
+              desc: "Fresh, polished trims tailored to each pet’s look.",
             },
             {
               num: "02",
@@ -39,7 +39,7 @@ export function getServicesScene() {
             {
               num: "03",
               title: "GENTLE GROOMING",
-              desc: "Soothing bath rituals, nail care, and one-on-one attention.",
+              desc: "Gentle care, nail care, and focused one-on-one attention.",
             },
           ].map((item) => (
             <div

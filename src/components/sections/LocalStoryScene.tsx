@@ -46,7 +46,7 @@ export function getLocalStoryScene() {
 
           <div className="flex flex-wrap gap-3 pt-1 text-xs font-bold font-mono text-teal-primary">
             <a
-              href="https://facebook.com/tealtailsstylingLLC"
+              href="https://www.facebook.com/tealtailsstylingLLC"
               target="_blank"
               rel="noopener noreferrer"
               className="hover:text-teal-deep underline"
@@ -54,7 +54,14 @@ export function getLocalStoryScene() {
               Facebook: /tealtailsstylingLLC
             </a>
             <span className="text-charcoal/30">•</span>
-            <span>Instagram: @tealtails_styling</span>
+            <a
+              href="https://www.instagram.com/tealtails_styling/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:text-teal-deep underline"
+            >
+              Instagram: @tealtails_styling
+            </a>
           </div>
         </div>
       </div>

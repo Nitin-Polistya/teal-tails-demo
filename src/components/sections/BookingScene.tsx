@@ -25,7 +25,7 @@ export function getBookingScene() {
         {/* Action Pair */}
         <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
           <a
-            href="https://facebook.com/tealtailsstylingLLC"
+            href="https://www.facebook.com/tealtailsstylingLLC"
             target="_blank"
             rel="noopener noreferrer"
             className="px-8 py-4 rounded-full bg-cream-warm text-teal-deep font-bold hover:bg-cream-paper transition-all duration-300 text-xs tracking-wider uppercase shadow-xl text-center hover:scale-105"
@@ -73,8 +73,28 @@ export function getBookingScene() {
               <p className="font-bold text-cream-paper uppercase text-xs tracking-wider text-teal-primary">
                 SOCIAL MEDIA
               </p>
-              <p className="text-xs text-cream-warm/80 mt-0.5">Facebook: facebook.com/tealtailsstylingLLC</p>
-              <p className="text-xs text-cream-warm/80">Instagram: @tealtails_styling</p>
+              <p className="text-xs text-cream-warm/80 mt-0.5">
+                Facebook:{" "}
+                <a
+                  href="https://www.facebook.com/tealtailsstylingLLC"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="underline hover:text-cream-paper"
+                >
+                  facebook.com/tealtailsstylingLLC
+                </a>
+              </p>
+              <p className="text-xs text-cream-warm/80">
+                Instagram:{" "}
+                <a
+                  href="https://www.instagram.com/tealtails_styling/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="underline hover:text-cream-paper"
+                >
+                  @tealtails_styling
+                </a>
+              </p>
             </div>
           </div>
 

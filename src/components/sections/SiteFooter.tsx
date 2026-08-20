@@ -12,15 +12,22 @@ export default function SiteFooter() {
 
         <div className="flex items-center gap-6">
           <a
-            href="https://facebook.com/tealtailsstylingLLC"
+            href="https://www.facebook.com/tealtailsstylingLLC"
             target="_blank"
             rel="noopener noreferrer"
-            className="hover:text-cream-paper transition-colors"
+            className="hover:text-cream-paper transition-colors underline"
           >
             Facebook
           </a>
           <span>·</span>
-          <span>Instagram: @tealtails_styling</span>
+          <a
+            href="https://www.instagram.com/tealtails_styling/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hover:text-cream-paper transition-colors underline"
+          >
+            Instagram: @tealtails_styling
+          </a>
         </div>
       </div>
     </footer>
