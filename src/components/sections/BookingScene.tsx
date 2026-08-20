@@ -3,6 +3,9 @@
 import React from "react";
 
 export function getBookingScene() {
+  const moegoUrl =
+    "https://booking.moego.pet/go/form?formId=26185c32e77e415ab87660531ae01fd4";
+
   return {
     id: "booking",
     bgColor: "#064C4B", // Deep Teal
@@ -25,7 +28,7 @@ export function getBookingScene() {
         {/* Action Pair */}
         <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
           <a
-            href="https://www.facebook.com/tealtailsstylingLLC"
+            href={moegoUrl}
             target="_blank"
             rel="noopener noreferrer"
             className="px-8 py-4 rounded-full bg-cream-warm text-teal-deep font-bold hover:bg-cream-paper transition-all duration-300 text-xs tracking-wider uppercase shadow-xl text-center hover:scale-105"
@@ -99,7 +102,14 @@ export function getBookingScene() {
           </div>
 
           <div className="pt-4 border-t border-cream-warm/15 text-[11px] font-mono text-cream-warm/60 flex items-center justify-between">
-            <span>Intake via MoeGo Pet Intake</span>
+            <a
+              href={moegoUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline hover:text-cream-paper transition-colors"
+            >
+              Intake via MoeGo Pet Intake
+            </a>
             <span className="text-teal-primary font-bold">Est. 2026</span>
           </div>
         </div>
